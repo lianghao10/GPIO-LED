@@ -1,0 +1,10 @@
+# Compiled binaries and object files
+key_led
+*.o
+*.out
+*.elf
+*.bin
+
+# IDE files
+.vscode/
+*.swp
